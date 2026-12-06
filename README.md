@@ -1,23 +1,29 @@
-# Introduction to GitHub
+# Introduction to GitHub for Pathway Systems Mapping
 
-_Get started using GitHub in less than an hour._
+_Learn GitHub by building a first pathway systems map._
 
 ## Welcome
 
-People use GitHub to build some of the most advanced technologies in the world. Whether you’re visualizing data or building a new game, there’s a whole community and set of tools on GitHub that can help you do it even better. GitHub Skills’ “Introduction to GitHub” exercise guides you through everything you need to start contributing in less than an hour.
+Use this exercise to learn core GitHub skills while starting a repository for a pathway systems mapping project. You’ll create a small, version-controlled map with a data table and a graph that GitHub renders from Mermaid syntax.
 
-- **Who is this for**: New developers, new GitHub users, and students.
-- **What you'll learn**: We'll introduce repositories, branches, commits, and pull requests.
-- **What you'll build**: We'll make a short Markdown file you can use as your [profile README](https://docs.github.com/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme).
+- **Who is this for**: People who are new to GitHub and want to organize pathway or systems mapping work.
+- **What you'll learn**: Repositories, branches, commits, pull requests, and how to review changes.
+- **What you'll build**: A starter pathway map with a small data table and a Mermaid graph.
 - **Prerequisites**: None. This exercise is a great introduction for your first day on GitHub.
 - **How long**: This exercise takes less than one hour to complete.
 
 In this exercise, you will:
 
-1. Create a branch
-2. Commit a file
-3. Open a pull request
-4. Merge your pull request
+1. Create a branch for a map change.
+2. Add a pathway map with example nodes, relationships, and a graph.
+3. Open a pull request to review the change.
+4. Merge the map into your project.
+
+The example is intentionally small and generic. Replace it with your own pathway concepts as you learn. Do not commit personal, confidential, or otherwise sensitive project data to a public repository.
+
+### Growing the project
+
+Keep stable records in versioned files as the map grows. For example, you can organize node and relationship data in `data/nodes.csv` and `data/links.csv`, then keep a Mermaid diagram in Markdown for a quick visual overview. Use consistent IDs between the data and the graph so you can check that each connection points to a real node. GitHub displays Mermaid diagrams in Markdown files; see the [Mermaid documentation](https://mermaid.js.org/intro/).
 
 ### How to start this exercise
 

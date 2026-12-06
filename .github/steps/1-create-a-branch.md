@@ -20,11 +20,7 @@ Branches allow you to separate your work from the `main` branch.
 In other words, everyone's work is safe while you contribute.
 For more information, see "[About branches](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches)".
 
-**What is a profile README?**: A _[profile README](https://docs.github.com/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme)_
-is essentially an "About me" section on your GitHub profile where you can share information about yourself with the community on GitHub.com.
-GitHub shows your profile README at the top of your profile page. For more information, see "[Managing your profile README](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme)".
-
-![screenshot showing an example profile readme](../images/example-profile-readme.png)
+In this exercise, you'll use your repository to start a pathway systems map. A map can record the important parts of a system as **nodes** and the connections between them as **relationships**. A branch gives you a safe place to propose changes to that map before they become part of `main`.
 
 ### :keyboard: Activity: Your first branch
 
